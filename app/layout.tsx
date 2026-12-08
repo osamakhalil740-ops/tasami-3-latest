@@ -7,7 +7,7 @@ import GoogleTagManager, {
 } from "@/components/GoogleTagManager";
 import GtmRouteEvents from "@/components/GtmRouteEvents";
 import { buildPageMetadata } from "@/lib/seo";
-import { fontVariables } from "@/lib/fonts";
+import { FONT_STYLESHEET } from "@/lib/fonts";
 
 export const metadata = {
   ...buildPageMetadata({
@@ -34,8 +34,11 @@ export const viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="ar" dir="rtl" suppressHydrationWarning className={fontVariables}>
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href={FONT_STYLESHEET} rel="stylesheet" />
         <GoogleTagManager />
         <JsonLd />
       </head>

@@ -12,6 +12,12 @@
   --color-background: #f8f9fb; /* Slightly warmer/richer off-white */
   --color-foreground: #1a1a1a;
   --color-foreground-muted: #5f6672;
+  /* Families match the stylesheet in app/layout.tsx. */
+  --font-arabic: "Tajawal", Tahoma, sans-serif;
+  --font-latin: "Montserrat", system-ui, sans-serif;
+  --font-noto-devanagari: "Noto Sans Devanagari", sans-serif;
+  --font-noto-nastaliq: "Noto Nastaliq Urdu", serif;
+  --font-noto-bengali: "Noto Sans Bengali", sans-serif;
   /* Headings share the body family (Tajawal 700) — one Arabic font site-wide. */
   --font-heading-ar: var(--font-arabic);
   --color-card: #ffffff;
